@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:390px;height:844px;overflow:hidden;background:#F7F4EF;font-family:'DM Sans',sans-serif;padding:52px 28px 36px;}
+.step-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;}
+.step{font-size:11px;font-weight:600;color:#A89880;letter-spacing:1.5px;text-transform:uppercase;}
+.prog{width:100%;height:4px;background:#E4DDD4;border-radius:2px;margin-bottom:34px;overflow:hidden;}
+.prog-fill{width:60%;height:100%;background:#C4904C;border-radius:2px;}
+h2{font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:#1C1C1E;margin-bottom:6px;}
+.sub{font-size:13px;color:#8C7C6C;margin-bottom:24px;line-height:1.6;font-weight:400;}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px;}
+.chip{padding:16px 14px;background:#fff;border:1.5px solid #DDD0C0;border-radius:14px;cursor:pointer;text-align:left;}
+.chip.active{border-color:#C4904C;background:#FDFAF6;box-shadow:0 4px 16px rgba(196,144,76,0.1);}
+.chip-icon{width:36px;height:36px;border-radius:9px;background:#F0EBE3;display:flex;align-items:center;justify-content:center;margin-bottom:10px;}
+.chip.active .chip-icon{background:rgba(196,144,76,0.12);}
+.chip-icon svg{width:18px;height:18px;stroke:#8C7C6C;fill:none;stroke-width:1.7;}
+.chip.active .chip-icon svg{stroke:#C4904C;}
+.chip h3{font-size:13px;font-weight:600;color:#1C1C1E;margin-bottom:2px;}
+.chip p{font-size:11px;color:#8C7C6C;font-weight:400;}
+.note{font-size:12px;color:#A89880;margin-bottom:18px;font-weight:500;}
+.note span{color:#C4904C;font-weight:600;}
+.btn{width:100%;height:52px;background:#1C1C1E;border:none;border-radius:13px;color:#F7F4EF;font-size:15px;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;}
+</style>
+</head>
+<body>
+<div class="step-row"><span class="step">Step 3 of 5</span><span class="step">60%</span></div>
+<div class="prog"><div class="prog-fill"></div></div>
+<h2>What will you design?</h2>
+<p class="sub">Select all that apply — Canvas adapts to your creative goals.</p>
+<div class="grid">
+  <div class="chip active">
+    <div class="chip-icon"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><line x1="7" y1="18" x2="17" y2="18"/></svg></div>
+    <h3>Mobile Apps</h3><p>iOS & Android UI</p>
+  </div>
+  <div class="chip active">
+    <div class="chip-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+    <h3>Websites</h3><p>Web & landing pages</p>
+  </div>
+  <div class="chip">
+    <div class="chip-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+    <h3>Illustrations</h3><p>Art & graphic design</p>
+  </div>
+  <div class="chip active">
+    <div class="chip-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="1"/><path d="M8 21h8m-4-4v4"/></svg></div>
+    <h3>Presentations</h3><p>Decks & slide design</p>
+  </div>
+  <div class="chip">
+    <div class="chip-icon"><svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+    <h3>Motion Design</h3><p>Animations & video</p>
+  </div>
+  <div class="chip">
+    <div class="chip-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M4.22 4.22l2.12 2.12m11.32 11.32l2.12 2.12M2 12h3m14 0h3M4.22 19.78l2.12-2.12M18.66 5.34l-2.12 2.12"/></svg></div>
+    <h3>Brand & Logo</h3><p>Identity & branding</p>
+  </div>
+</div>
+<div class="note"><span>3 selected</span> — you can change this anytime in settings</div>
+<button class="btn">Continue</button>
+</body>
+</html>

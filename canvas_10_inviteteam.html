@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:390px;height:844px;overflow:hidden;background:#F7F4EF;font-family:'DM Sans',sans-serif;padding:52px 28px 36px;}
+.accent{position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(232,180,120,0.14) 0%,transparent 70%);top:-60px;right:-60px;}
+.step-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;}
+.step{font-size:11px;font-weight:600;color:#A89880;letter-spacing:1.5px;text-transform:uppercase;}
+.prog{width:100%;height:4px;background:#E4DDD4;border-radius:2px;margin-bottom:34px;overflow:hidden;}
+.prog-fill{width:80%;height:100%;background:#C4904C;border-radius:2px;}
+h2{font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:#1C1C1E;margin-bottom:6px;}
+.sub{font-size:13px;color:#8C7C6C;margin-bottom:24px;line-height:1.6;font-weight:400;}
+.invite-box{background:#fff;border:1.5px solid #DDD0C0;border-radius:16px;padding:16px;margin-bottom:14px;}
+.member{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid #F0EBE3;}
+.member:last-child{border-bottom:none;padding-bottom:0;}
+.avatar{width:38px;height:38px;border-radius:10px;background:#F0EBE3;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#8C7C6C;flex-shrink:0;}
+.member-info{flex:1;}
+.member-info h4{font-size:13px;font-weight:600;color:#1C1C1E;margin-bottom:1px;}
+.member-info p{font-size:11px;color:#A89880;font-weight:400;}
+.role{padding:3px 10px;border-radius:6px;font-size:11px;font-weight:600;}
+.owner{background:#F0EBE3;color:#8C6040;}
+.editor{background:rgba(196,144,76,0.1);color:#C4904C;}
+.viewer{background:#EEF5F0;color:#5C8C6C;}
+.add-row{display:flex;gap:10px;margin-bottom:16px;}
+.add-input{flex:1;height:48px;background:#fff;border:1.5px dashed #DDD0C0;border-radius:12px;color:#8C7C6C;font-size:13px;padding:0 15px;font-family:'DM Sans',sans-serif;outline:none;}
+.add-btn{width:48px;height:48px;background:#1C1C1E;border:none;border-radius:12px;color:#F7F4EF;font-size:22px;cursor:pointer;}
+.link-box{background:#FDFAF6;border:1.5px solid #E4DDD4;border-radius:12px;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;margin-bottom:22px;}
+.link-box p{font-size:12px;color:#8C7C6C;font-weight:400;}
+.link-box span{font-size:12px;font-weight:600;color:#C4904C;cursor:pointer;}
+.btn{width:100%;height:52px;background:#1C1C1E;border:none;border-radius:13px;color:#F7F4EF;font-size:15px;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;}
+.skip{text-align:center;font-size:12px;color:#A89880;margin-top:14px;font-weight:500;cursor:pointer;}
+</style>
+</head>
+<body>
+<div class="accent"></div>
+<div class="step-row"><span class="step">Step 4 of 5</span><span class="step">80%</span></div>
+<div class="prog"><div class="prog-fill"></div></div>
+<h2>Invite your team</h2>
+<p class="sub">Canvas is better together. Add teammates to collaborate in real-time.</p>
+<div class="invite-box">
+  <div class="member"><div class="avatar">SF</div><div class="member-info"><h4>Sadia Farooq</h4><p>sadia@example.com</p></div><div class="role owner">Owner</div></div>
+  <div class="member"><div class="avatar">AH</div><div class="member-info"><h4>Ali Hassan</h4><p>ali@example.com</p></div><div class="role editor">Editor</div></div>
+  <div class="member"><div class="avatar">SK</div><div class="member-info"><h4>Sara Khan</h4><p>sara@example.com</p></div><div class="role viewer">Viewer</div></div>
+</div>
+<div class="add-row">
+  <input class="add-input" placeholder="Add teammate by email..."/>
+  <button class="add-btn">+</button>
+</div>
+<div class="link-box">
+  <p>canvas.app/invite/abc123xyz</p>
+  <span>Copy Link</span>
+</div>
+<button class="btn">Launch Canvas</button>
+<div class="skip">Skip for now</div>
+</body>
+</html>

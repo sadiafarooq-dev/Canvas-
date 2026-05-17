@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:390px;height:844px;overflow:hidden;background:#F7F4EF;font-family:'DM Sans',sans-serif;padding:52px 28px 36px;}
+.step-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;}
+.step{font-size:11px;font-weight:600;color:#A89880;letter-spacing:1.5px;text-transform:uppercase;}
+.prog{width:100%;height:4px;background:#E4DDD4;border-radius:2px;margin-bottom:34px;overflow:hidden;}
+.prog-fill{width:40%;height:100%;background:#C4904C;border-radius:2px;}
+h2{font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:#1C1C1E;margin-bottom:6px;}
+.sub{font-size:13px;color:#8C7C6C;margin-bottom:30px;line-height:1.6;font-weight:400;}
+.level{padding:16px 20px;background:#fff;border:1.5px solid #DDD0C0;border-radius:14px;margin-bottom:10px;cursor:pointer;display:flex;align-items:center;gap:14px;}
+.level.active{border-color:#C4904C;background:#FDFAF6;box-shadow:0 6px 20px rgba(196,144,76,0.1);}
+.lvl-badge{width:40px;height:40px;border-radius:10px;background:#F0EBE3;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#8C7C6C;letter-spacing:1px;flex-shrink:0;}
+.level.active .lvl-badge{background:rgba(196,144,76,0.15);color:#C4904C;}
+.lvl-info{flex:1;}
+.lvl-info h3{font-size:14px;font-weight:600;color:#1C1C1E;margin-bottom:2px;}
+.lvl-info p{font-size:12px;color:#8C7C6C;font-weight:400;}
+.lvl-bars{display:flex;gap:3px;margin-left:auto;}
+.bar{width:6px;height:20px;border-radius:3px;background:#E4DDD4;}
+.bar.on{background:#C4904C;}
+.slider-section{margin:24px 0 28px;}
+.slider-label{display:flex;justify-content:space-between;font-size:11px;color:#A89880;margin-bottom:10px;font-weight:500;letter-spacing:0.5px;}
+.track{width:100%;height:6px;background:#E4DDD4;border-radius:3px;position:relative;}
+.fill{width:42%;height:100%;background:#C4904C;border-radius:3px;}
+.thumb{position:absolute;top:-9px;left:40%;width:24px;height:24px;background:#fff;border:2.5px solid #C4904C;border-radius:50%;box-shadow:0 4px 12px rgba(196,144,76,0.25);}
+.btn{width:100%;height:52px;background:#1C1C1E;border:none;border-radius:13px;color:#F7F4EF;font-size:15px;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;}
+</style>
+</head>
+<body>
+<div class="step-row"><span class="step">Step 2 of 5</span><span class="step">40%</span></div>
+<div class="prog"><div class="prog-fill"></div></div>
+<h2>Your skill level?</h2>
+<p class="sub">We'll tailor Canvas to match your experience and needs.</p>
+<div class="level"><div class="lvl-badge">01</div><div class="lvl-info"><h3>Beginner</h3><p>Just starting, learning the basics</p></div><div class="lvl-bars"><div class="bar on"></div><div class="bar"></div><div class="bar"></div></div></div>
+<div class="level active"><div class="lvl-badge">02</div><div class="lvl-info"><h3>Intermediate</h3><p>Comfortable with design tools</p></div><div class="lvl-bars"><div class="bar on"></div><div class="bar on"></div><div class="bar"></div></div></div>
+<div class="level"><div class="lvl-badge">03</div><div class="lvl-info"><h3>Professional</h3><p>Years of hands-on experience</p></div><div class="lvl-bars"><div class="bar on"></div><div class="bar on"></div><div class="bar on"></div></div></div>
+<div class="slider-section">
+  <div class="slider-label"><span>Beginner</span><span>Expert</span></div>
+  <div class="track"><div class="fill"></div><div class="thumb"></div></div>
+</div>
+<button class="btn">Continue</button>
+</body>
+</html>

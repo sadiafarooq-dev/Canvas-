@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:390px;height:844px;overflow:hidden;background:#F7F4EF;font-family:'DM Sans',sans-serif;display:flex;align-items:center;justify-content:center;position:relative;}
+.bg-circle{position:absolute;border-radius:50%;}
+.c1{width:500px;height:500px;background:radial-gradient(circle,rgba(232,180,120,0.18) 0%,transparent 70%);top:-120px;right:-160px;}
+.c2{width:360px;height:360px;background:radial-gradient(circle,rgba(180,210,200,0.2) 0%,transparent 70%);bottom:-100px;left:-100px;}
+.line{position:absolute;background:rgba(180,160,130,0.08);}
+.l1{width:1px;height:100%;left:40px;top:0;}
+.l2{width:1px;height:100%;right:40px;top:0;}
+.l3{width:100%;height:1px;top:200px;left:0;}
+.l4{width:100%;height:1px;bottom:200px;left:0;}
+.wrap{display:flex;flex-direction:column;align-items:center;gap:0;z-index:2;}
+.logo-box{width:88px;height:88px;background:#1C1C1E;border-radius:24px;display:flex;align-items:center;justify-content:center;margin-bottom:28px;box-shadow:0 24px 64px rgba(28,28,30,0.18);}
+.logo-inner{width:44px;height:44px;position:relative;}
+.logo-inner::before{content:'';position:absolute;top:0;left:0;width:26px;height:26px;border-radius:6px;background:#E8B478;}
+.logo-inner::after{content:'';position:absolute;bottom:0;right:0;width:26px;height:26px;border-radius:6px;background:rgba(255,255,255,0.25);}
+.app-name{font-family:'Playfair Display',serif;font-size:42px;font-weight:900;color:#1C1C1E;letter-spacing:-2px;margin-bottom:10px;}
+.tagline{font-size:13px;font-weight:400;color:#8C8070;letter-spacing:2px;text-transform:uppercase;margin-bottom:52px;}
+.loader{display:flex;gap:7px;}
+.dot{width:7px;height:7px;border-radius:50%;}
+.d1{background:#D4B896;opacity:0.35;}
+.d2{background:#C4A070;opacity:0.65;}
+.d3{background:#1C1C1E;}
+.ver{position:absolute;bottom:36px;font-size:11px;color:#C0B0A0;letter-spacing:1px;}
+.status{position:absolute;top:0;left:0;right:0;height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;}
+.status .time{font-size:15px;font-weight:600;color:#1C1C1E;}
+.status .right{font-size:12px;color:#8C8070;display:flex;gap:6px;align-items:center;}
+</style>
+</head>
+<body>
+<div class="bg-circle c1"></div>
+<div class="bg-circle c2"></div>
+<div class="line l1"></div>
+<div class="line l2"></div>
+<div class="line l3"></div>
+<div class="line l4"></div>
+<div class="status">
+  <span class="time">9:41</span>
+  <div class="right"><span>●●●</span><span>100%</span></div>
+</div>
+<div class="wrap">
+  <div class="logo-box"><div class="logo-inner"></div></div>
+  <div class="app-name">Canvas</div>
+  <div class="tagline">Design · Create · Collaborate</div>
+  <div class="loader">
+    <div class="dot d1"></div>
+    <div class="dot d2"></div>
+    <div class="dot d3"></div>
+  </div>
+</div>
+<div class="ver">Version 2.0</div>
+</body>
+</html>

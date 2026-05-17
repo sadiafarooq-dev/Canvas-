@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:390px;height:844px;overflow:hidden;background:#F7F4EF;font-family:'DM Sans',sans-serif;padding:52px 28px 36px;}
+.accent{position:absolute;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(232,180,120,0.14) 0%,transparent 70%);top:-60px;right:-60px;}
+.back{width:42px;height:42px;border-radius:12px;background:#EEEAE3;border:none;display:flex;align-items:center;justify-content:center;margin-bottom:44px;cursor:pointer;font-size:18px;color:#1C1C1E;}
+.icon-wrap{width:72px;height:72px;background:#fff;border:1.5px solid #DDD0C0;border-radius:20px;display:flex;align-items:center;justify-content:center;margin-bottom:24px;}
+.icon-wrap svg{width:32px;height:32px;stroke:#C4904C;fill:none;stroke-width:1.8;}
+h2{font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:#1C1C1E;margin-bottom:8px;}
+.sub{font-size:13px;color:#8C7C6C;line-height:1.65;margin-bottom:6px;font-weight:400;}
+.email{font-size:13px;font-weight:600;color:#C4904C;margin-bottom:38px;}
+.otp-row{display:flex;gap:11px;margin-bottom:30px;}
+.otp-box{flex:1;height:62px;background:#fff;border:1.5px solid #DDD0C0;border-radius:14px;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:#1C1C1E;}
+.otp-box.filled{border-color:#C4904C;color:#C4904C;background:rgba(196,144,76,0.05);}
+.otp-box.active{border-color:#C4904C;box-shadow:0 0 0 3px rgba(196,144,76,0.12);}
+.btn{width:100%;height:52px;background:#1C1C1E;border:none;border-radius:13px;color:#F7F4EF;font-size:15px;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;}
+.resend{text-align:center;font-size:13px;color:#8C7C6C;margin-top:18px;}
+.resend span{color:#C4904C;font-weight:600;}
+.timer{text-align:center;font-size:11px;color:#B0A090;margin-top:8px;letter-spacing:0.5px;}
+</style>
+</head>
+<body>
+<div class="accent"></div>
+<div class="back">&#8592;</div>
+<div class="icon-wrap">
+  <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 7l10 7 10-7"/></svg>
+</div>
+<h2>Check your email</h2>
+<p class="sub">We sent a 4-digit verification code to</p>
+<p class="email">sadia@example.com</p>
+<div class="otp-row">
+  <div class="otp-box filled">8</div>
+  <div class="otp-box filled">4</div>
+  <div class="otp-box active"></div>
+  <div class="otp-box"></div>
+</div>
+<button class="btn">Verify & Continue</button>
+<div class="resend">Didn't receive it? <span>Resend code</span></div>
+<div class="timer">Code expires in 04:32</div>
+</body>
+</html>

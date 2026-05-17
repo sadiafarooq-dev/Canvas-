@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:390px;height:844px;overflow:hidden;background:#F7F4EF;font-family:'DM Sans',sans-serif;padding:52px 28px 36px;}
+.accent{position:absolute;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(180,210,200,0.18) 0%,transparent 70%);bottom:-80px;left:-80px;}
+.logo{display:flex;align-items:center;gap:11px;margin-bottom:44px;}
+.logo-box{width:40px;height:40px;background:#1C1C1E;border-radius:11px;display:flex;align-items:center;justify-content:center;}
+.logo-inner{width:20px;height:20px;position:relative;}
+.logo-inner::before{content:'';position:absolute;top:0;left:0;width:12px;height:12px;border-radius:3px;background:#E8B478;}
+.logo-inner::after{content:'';position:absolute;bottom:0;right:0;width:12px;height:12px;border-radius:3px;background:rgba(255,255,255,0.3);}
+.logo p{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:#1C1C1E;}
+h2{font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:#1C1C1E;margin-bottom:6px;letter-spacing:-0.5px;}
+.sub{font-size:13px;color:#8C7C6C;margin-bottom:32px;font-weight:400;}
+.field{margin-bottom:13px;}
+.field label{display:block;font-size:11px;font-weight:600;color:#A89880;margin-bottom:7px;letter-spacing:1.5px;text-transform:uppercase;}
+.field input{width:100%;height:48px;background:#fff;border:1.5px solid #DDD0C0;border-radius:12px;color:#1C1C1E;font-size:14px;padding:0 15px;font-family:'DM Sans',sans-serif;outline:none;}
+.field input.active{border-color:#C4904C;}
+.forgot{text-align:right;font-size:12px;font-weight:600;color:#C4904C;margin-top:-5px;margin-bottom:22px;}
+.btn{width:100%;height:52px;background:#1C1C1E;border:none;border-radius:13px;color:#F7F4EF;font-size:15px;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;}
+.divider{display:flex;align-items:center;gap:12px;margin:18px 0;}
+.divider span{flex:1;height:1px;background:#E4DDD4;}
+.divider p{font-size:11px;color:#A89880;font-weight:500;letter-spacing:1px;text-transform:uppercase;}
+.social{display:flex;gap:10px;}
+.sbtn{flex:1;height:48px;background:#fff;border:1.5px solid #DDD0C0;border-radius:12px;font-size:13px;font-weight:500;color:#1C1C1E;cursor:pointer;font-family:'DM Sans',sans-serif;}
+.link{text-align:center;font-size:13px;color:#8C7C6C;margin-top:18px;}
+.link span{color:#C4904C;font-weight:600;}
+</style>
+</head>
+<body>
+<div class="accent"></div>
+<div class="logo"><div class="logo-box"><div class="logo-inner"></div></div><p>Canvas</p></div>
+<h2>Welcome back</h2>
+<p class="sub">Sign in to continue designing</p>
+<div class="field"><label>Email Address</label><input type="email" value="sadia@example.com" class="active"/></div>
+<div class="field"><label>Password</label><input type="password" placeholder="Your password"/></div>
+<div class="forgot">Forgot password?</div>
+<button class="btn">Sign In</button>
+<div class="divider"><span></span><p>or continue with</p><span></span></div>
+<div class="social">
+  <button class="sbtn">G &nbsp; Google</button>
+  <button class="sbtn">&#xF8FF; &nbsp; Apple</button>
+</div>
+<div class="link">Don't have an account? <span>Sign up free</span></div>
+</body>
+</html>
