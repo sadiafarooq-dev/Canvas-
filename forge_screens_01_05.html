@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Forge – Screens 1–5</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:#060810;display:flex;flex-wrap:wrap;gap:32px;padding:40px;font-family:'DM Sans',sans-serif;justify-content:center;}
+
+  .screen{width:390px;height:844px;background:#0D1117;border-radius:44px;overflow:hidden;position:relative;border:1px solid #1E2433;flex-shrink:0;}
+  .screen-label{color:#4B5563;font-size:12px;text-align:center;margin-top:12px;font-family:'DM Sans',sans-serif;letter-spacing:1px;text-transform:uppercase;}
+
+  /* ── TOKENS ── */
+  :root{
+    --bg:#0D1117;
+    --bg2:#111827;
+    --bg3:#1A2235;
+    --accent:#4F8EF7;
+    --accent2:#7C3AED;
+    --text:#F9FAFB;
+    --muted:#6B7280;
+    --border:#1E2D45;
+    --card:#141C2E;
+  }
+
+  /* ══════════════════════════════
+     SCREEN 1 — SPLASH
+  ══════════════════════════════ */
+  .splash{background:linear-gradient(160deg,#0D1117 0%,#0A0F1E 60%,#0D1117 100%);}
+  .splash .glow{position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(79,142,247,0.18) 0%,transparent 70%);top:180px;left:-5px;}
+  .splash .glow2{position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,0.12) 0%,transparent 70%);top:220px;left:100px;}
+  .splash .logo-wrap{position:absolute;top:300px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:20px;}
+  .splash .logo-box{width:80px;height:80px;background:linear-gradient(135deg,#4F8EF7,#7C3AED);border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 40px rgba(79,142,247,0.4);}
+  .splash .logo-box span{font-family:'Syne',sans-serif;font-size:38px;font-weight:800;color:#fff;}
+  .splash .app-name{font-family:'Syne',sans-serif;font-size:36px;font-weight:800;color:#F9FAFB;letter-spacing:-1px;}
+  .splash .tagline{font-size:14px;color:#6B7280;letter-spacing:0.5px;text-align:center;}
+  .splash .loader{position:absolute;bottom:80px;left:50%;transform:translateX(-50%);display:flex;gap:6px;}
+  .splash .loader span{width:6px;height:6px;border-radius:50%;background:#4F8EF7;opacity:0.3;}
+  .splash .loader span:nth-child(2){opacity:0.6;}
+  .splash .loader span:nth-child(3){opacity:1;}
+
+  /* ══════════════════════════════
+     SCREEN 2 — WELCOME
+  ══════════════════════════════ */
+  .welcome{background:#0D1117;}
+  .welcome .hero{position:absolute;top:0;left:0;right:0;height:420px;background:linear-gradient(180deg,#111827 0%,#0D1117 100%);overflow:hidden;}
+  .welcome .hero-grid{position:absolute;top:0;left:0;right:0;bottom:0;background-image:linear-gradient(rgba(79,142,247,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(79,142,247,0.06) 1px,transparent 1px);background-size:40px 40px;}
+  .welcome .hero-screens{position:absolute;top:50px;left:50%;transform:translateX(-50%);width:280px;height:320px;}
+  .welcome .mock-screen{position:absolute;border-radius:16px;background:#141C2E;border:1px solid #1E2D45;}
+  .welcome .mock-screen.s1{width:140px;height:240px;top:40px;left:30px;transform:rotate(-8deg);box-shadow:0 20px 60px rgba(0,0,0,0.5);}
+  .welcome .mock-screen.s2{width:140px;height:240px;top:20px;right:30px;transform:rotate(6deg);box-shadow:0 20px 60px rgba(0,0,0,0.5);}
+  .welcome .mock-screen.s1::after,.welcome .mock-screen.s2::after{content:'';position:absolute;top:12px;left:12px;right:12px;height:4px;border-radius:2px;background:linear-gradient(90deg,#4F8EF7,#7C3AED);}
+  .welcome .content{position:absolute;bottom:0;left:0;right:0;padding:40px 32px 50px;background:linear-gradient(0deg,#0D1117 80%,transparent);}
+  .welcome .badge{display:inline-block;background:rgba(79,142,247,0.15);border:1px solid rgba(79,142,247,0.3);color:#4F8EF7;font-size:11px;padding:4px 12px;border-radius:20px;margin-bottom:16px;letter-spacing:0.5px;}
+  .welcome h1{font-family:'Syne',sans-serif;font-size:32px;font-weight:800;color:#F9FAFB;line-height:1.2;margin-bottom:12px;}
+  .welcome h1 span{color:#4F8EF7;}
+  .welcome p{font-size:14px;color:#6B7280;line-height:1.6;margin-bottom:32px;}
+  .btn-primary{width:100%;height:52px;background:linear-gradient(135deg,#4F8EF7,#7C3AED);border:none;border-radius:14px;color:#fff;font-size:15px;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;letter-spacing:0.3px;}
+  .btn-secondary{width:100%;height:52px;background:transparent;border:1px solid #1E2D45;border-radius:14px;color:#9CA3AF;font-size:15px;font-family:'DM Sans',sans-serif;cursor:pointer;margin-top:12px;}
+
+  /* ══════════════════════════════
+     SCREEN 3 — SIGN UP
+  ══════════════════════════════ */
+  .signup{background:#0D1117;padding:60px 32px 40px;}
+  .signup .back{width:40px;height:40px;border-radius:12px;background:#141C2E;border:1px solid #1E2D45;display:flex;align-items:center;justify-content:center;margin-bottom:32px;}
+  .signup .back span{color:#9CA3AF;font-size:18px;}
+  .signup h2{font-family:'Syne',sans-serif;font-size:28px;font-weight:800;color:#F9FAFB;margin-bottom:8px;}
+  .signup .sub{font-size:14px;color:#6B7280;margin-bottom:36px;}
+  .field{margin-bottom:16px;}
+  .field label{display:block;font-size:12px;color:#9CA3AF;margin-bottom:8px;letter-spacing:0.5px;text-transform:uppercase;}
+  .field input{width:100%;height:52px;background:#141C2E;border:1px solid #1E2D45;border-radius:12px;color:#F9FAFB;font-size:15px;padding:0 16px;font-family:'DM Sans',sans-serif;outline:none;}
+  .field input.active{border-color:#4F8EF7;box-shadow:0 0 0 3px rgba(79,142,247,0.1);}
+  .field .hint{font-size:11px;color:#4B5563;margin-top:6px;}
+  .divider{display:flex;align-items:center;gap:12px;margin:24px 0;}
+  .divider span{flex:1;height:1px;background:#1E2D45;}
+  .divider p{font-size:12px;color:#4B5563;}
+  .social-row{display:flex;gap:12px;margin-bottom:28px;}
+  .social-btn{flex:1;height:48px;background:#141C2E;border:1px solid #1E2D45;border-radius:12px;color:#9CA3AF;font-size:13px;font-family:'DM Sans',sans-serif;cursor:pointer;}
+  .signup .login-link{text-align:center;font-size:13px;color:#6B7280;}
+  .signup .login-link span{color:#4F8EF7;}
+
+  /* ══════════════════════════════
+     SCREEN 4 — LOGIN
+  ══════════════════════════════ */
+  .login{background:#0D1117;padding:60px 32px 40px;}
+  .login .logo-small{display:flex;align-items:center;gap:10px;margin-bottom:40px;}
+  .login .logo-small .box{width:36px;height:36px;background:linear-gradient(135deg,#4F8EF7,#7C3AED);border-radius:10px;display:flex;align-items:center;justify-content:center;}
+  .login .logo-small .box span{font-family:'Syne',sans-serif;font-size:17px;font-weight:800;color:#fff;}
+  .login .logo-small p{font-family:'Syne',sans-serif;font-size:18px;font-weight:700;color:#F9FAFB;}
+  .login h2{font-family:'Syne',sans-serif;font-size:28px;font-weight:800;color:#F9FAFB;margin-bottom:8px;}
+  .login .sub{font-size:14px;color:#6B7280;margin-bottom:36px;}
+  .forgot{text-align:right;font-size:12px;color:#4F8EF7;margin-top:-8px;margin-bottom:24px;}
+  .login .signup-link{text-align:center;font-size:13px;color:#6B7280;margin-top:24px;}
+  .login .signup-link span{color:#4F8EF7;}
+
+  /* ══════════════════════════════
+     SCREEN 5 — OTP
+  ══════════════════════════════ */
+  .otp{background:#0D1117;padding:60px 32px 40px;}
+  .otp .back{width:40px;height:40px;border-radius:12px;background:#141C2E;border:1px solid #1E2D45;display:flex;align-items:center;justify-content:center;margin-bottom:40px;}
+  .otp .back span{color:#9CA3AF;font-size:18px;}
+  .otp .icon{width:72px;height:72px;background:rgba(79,142,247,0.1);border:1px solid rgba(79,142,247,0.2);border-radius:20px;display:flex;align-items:center;justify-content:center;margin-bottom:24px;}
+  .otp .icon span{font-size:32px;}
+  .otp h2{font-family:'Syne',sans-serif;font-size:28px;font-weight:800;color:#F9FAFB;margin-bottom:8px;}
+  .otp .sub{font-size:14px;color:#6B7280;margin-bottom:8px;line-height:1.6;}
+  .otp .email{font-size:14px;color:#4F8EF7;margin-bottom:40px;}
+  .otp-boxes{display:flex;gap:12px;margin-bottom:32px;}
+  .otp-box{flex:1;height:60px;background:#141C2E;border:1px solid #1E2D45;border-radius:14px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:24px;font-weight:700;color:#F9FAFB;}
+  .otp-box.filled{border-color:#4F8EF7;color:#4F8EF7;background:rgba(79,142,247,0.08);}
+  .otp-box.active{border-color:#4F8EF7;box-shadow:0 0 0 3px rgba(79,142,247,0.15);}
+  .otp .resend{text-align:center;font-size:13px;color:#6B7280;margin-top:20px;}
+  .otp .resend span{color:#4F8EF7;}
+  .otp .timer{text-align:center;font-size:12px;color:#4B5563;margin-top:8px;}
+</style>
+</head>
+<body>
+
+<!-- SCREEN 1: SPLASH -->
+<div>
+<div class="screen splash">
+  <div class="glow"></div>
+  <div class="glow2"></div>
+  <div class="logo-wrap">
+    <div class="logo-box"><span>F</span></div>
+    <div class="app-name">Forge</div>
+    <div class="tagline">Design. Together. Intelligently.</div>
+  </div>
+  <div class="loader">
+    <span></span><span></span><span></span>
+  </div>
+</div>
+<div class="screen-label">01 · Splash Screen</div>
+</div>
+
+<!-- SCREEN 2: WELCOME -->
+<div>
+<div class="screen welcome">
+  <div class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-screens">
+      <div class="mock-screen s1"></div>
+      <div class="mock-screen s2"></div>
+    </div>
+  </div>
+  <div class="content">
+    <div class="badge">✦ AI-Powered Design Tool</div>
+    <h1>Design <span>faster</span> than ever before</h1>
+    <p>Forge brings AI, collaboration, and simplicity into one powerful design workspace.</p>
+    <button class="btn-primary">Get Started — It's Free</button>
+    <button class="btn-secondary">I already have an account</button>
+  </div>
+</div>
+<div class="screen-label">02 · Welcome</div>
+</div>
+
+<!-- SCREEN 3: SIGN UP -->
+<div>
+<div class="screen signup">
+  <div class="back"><span>←</span></div>
+  <h2>Create account</h2>
+  <p class="sub">Join 50,000+ designers using Forge</p>
+  <div class="social-row">
+    <button class="social-btn">🌐 Google</button>
+    <button class="social-btn">🍎 Apple</button>
+  </div>
+  <div class="divider"><span></span><p>or continue with email</p><span></span></div>
+  <div class="field">
+    <label>Full Name</label>
+    <input type="text" value="Sadia Ahmed" class="active"/>
+  </div>
+  <div class="field">
+    <label>Email Address</label>
+    <input type="email" placeholder="you@example.com"/>
+  </div>
+  <div class="field">
+    <label>Password</label>
+    <input type="password" placeholder="Min. 8 characters"/>
+    <div class="hint">Use letters, numbers and symbols</div>
+  </div>
+  <button class="btn-primary" style="margin-top:8px;">Create My Account</button>
+  <div class="login-link" style="margin-top:16px;">Already have an account? <span>Sign in</span></div>
+</div>
+<div class="screen-label">03 · Sign Up</div>
+</div>
+
+<!-- SCREEN 4: LOGIN -->
+<div>
+<div class="screen login">
+  <div class="logo-small">
+    <div class="box"><span>F</span></div>
+    <p>Forge</p>
+  </div>
+  <h2>Welcome back</h2>
+  <p class="sub">Sign in to continue designing</p>
+  <div class="field">
+    <label>Email Address</label>
+    <input type="email" value="sadia@example.com" class="active"/>
+  </div>
+  <div class="field">
+    <label>Password</label>
+    <input type="password" placeholder="Your password"/>
+  </div>
+  <div class="forgot">Forgot password?</div>
+  <button class="btn-primary">Sign In</button>
+  <div class="divider"><span></span><p>or</p><span></span></div>
+  <div class="social-row">
+    <button class="social-btn">🌐 Google</button>
+    <button class="social-btn">🍎 Apple</button>
+  </div>
+  <div class="signup-link">Don't have an account? <span>Sign up</span></div>
+</div>
+<div class="screen-label">04 · Login</div>
+</div>
+
+<!-- SCREEN 5: OTP -->
+<div>
+<div class="screen otp">
+  <div class="back"><span>←</span></div>
+  <div class="icon"><span>✉️</span></div>
+  <h2>Check your email</h2>
+  <p class="sub">We sent a 4-digit verification code to</p>
+  <p class="email">sadia@example.com</p>
+  <div class="otp-boxes">
+    <div class="otp-box filled">8</div>
+    <div class="otp-box filled">4</div>
+    <div class="otp-box active"></div>
+    <div class="otp-box"></div>
+  </div>
+  <button class="btn-primary">Verify Email</button>
+  <div class="resend">Didn't receive it? <span>Resend code</span></div>
+  <div class="timer">Code expires in 04:32</div>
+</div>
+<div class="screen-label">05 · OTP Verification</div>
+</div>
+
+</body>
+</html>
